@@ -11,7 +11,7 @@
 ## 📌 Project Info
 | | |
 |---|---|
-| 👤 **Student** | [Your Name] |
+| 👤 **Student** | Osama Abo-Khowayet |
 | 🏛️ **University** | University of Baghdad |
 | 🏗️ **Department** | Computer Engineering |
 | 📚 **Course** | Image Processing & Computer Vision |
